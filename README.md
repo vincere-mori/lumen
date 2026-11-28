@@ -29,6 +29,8 @@
 
 ## Download
 
+Готовые сборки Lumen лежат в Releases. Об ошибках и предложениях можно написать в [Issues](https://github.com/vincere-mori/lumen/issues).
+
 | Platform | Build |
 | --- | --- |
 | Windows | [Setup .exe](https://github.com/vincere-mori/lumen/releases/latest/download/Lumen_x64-setup.exe) / [MSI](https://github.com/vincere-mori/lumen/releases/latest/download/Lumen_x64_en-US.msi) |
@@ -59,6 +61,8 @@ Lumen помогает держать день в порядке без акка
 ## English version
 
 Lumen is a local-first discipline tracker built around tasks, habits, focus and daily scripture.
+
+This repository hosts Lumen releases. Use [Issues](https://github.com/vincere-mori/lumen/issues) to report bugs or suggest features.
 
 It is made for a simple daily rhythm: choose what matters, keep your habits visible, start a focus session, read scripture, and review the week without turning productivity into another feed.
 
