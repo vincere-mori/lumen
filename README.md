@@ -18,6 +18,8 @@
 
 Под делами видны привычки за последние семь дней. В воскресенье можно посмотреть итоги недели и оставить запись о том, что хочется запомнить.
 
+В настройках можно выбрать светлую или тёмную тему и увеличить текст до 125%. Пример сразу покажет, как будет выглядеть строка дела.
+
 Нажми на стих дня, чтобы перейти к чтению по методу Lectio Divina. Закладка сохранит стих, а поиск поможет найти его по тексту или ссылке на главу и стих.
 
 <p align="center">
@@ -53,6 +55,6 @@
 
 [Open Lumen](https://vincere-mori.github.io/lumen/) or [download a build](#download) for Windows, macOS, Linux or Android.
 
-Lumen puts today's tasks beside a daily Scripture reading. Start a focus session from any task, check off habits and look back at the week on Sunday. Tap the verse to begin Lectio Divina or save it for later. The interface is available in English and Russian. Scripture passages are in Russian.
+Lumen puts today's tasks beside a daily Scripture reading. Start a focus session from any task, check off habits and look back at the week on Sunday. Tap the verse to begin Lectio Divina or save it for later. In Settings, choose a theme and adjust text size up to 125%. The interface is available in English and Russian. Scripture passages are in Russian.
 
 Your entries stay on this device. There are no accounts, ads or cloud sync. To move between devices, export a JSON backup in Settings and import it on the other device. The backup includes your prayer journal.
