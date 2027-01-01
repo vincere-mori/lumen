@@ -1,4 +1,4 @@
-const CACHE = 'lumen-v19';
+const CACHE = 'lumen-v20';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './favicon.svg', "./vendor/react.js", "./vendor/react-dom.js", "./vendor/inter-cyrillic-wght-normal.woff2", "./vendor/inter-latin-wght-normal.woff2", "./vendor/cinzel-latin-500-normal.woff2", "./vendor/spectral-cyrillic-400-normal.woff2", "./vendor/spectral-latin-400-normal.woff2", "./vendor/spectral-cyrillic-400-italic.woff2", "./vendor/spectral-latin-400-italic.woff2", "./icons/icon-32.png", "./icons/icon-180.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-512-maskable.png"];
 
 self.addEventListener('install', event => {
